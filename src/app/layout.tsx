@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+
+// @ts-ignore
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Ivan Živolić | Junior Frontend & Mobile Developer",
-  description: "Ivan Živolić is a Junior Frontend & Mobile Developer.",
+  description: "Junior Frontend & Mobile Developer.",
 };
 
 export default function RootLayout({
